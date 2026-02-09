@@ -18,7 +18,7 @@ const PromoBanner = () => {
       <div className="bg-gradient-to-r from-purple-500 to-orange-400 text-black py-3 font-bold text-sm overflow-hidden whitespace-nowrap">
         <div className="animate-marquee inline-block">
           Get $100 off iPhone 15 Pro with code IPHONE100*{' '}
-          <a href="#" className="underline font-bold ml-1">
+          <a href="/" className="underline font-bold ml-1">
             Shop now
           </a>
         </div>
@@ -29,7 +29,7 @@ const PromoBanner = () => {
   return (
     <div className="bg-gradient-to-r from-purple-500 to-orange-400 text-black py-3 text-center font-bold text-sm">
       Get $100 off iPhone 15 Pro with code IPHONE100*{' '}
-      <a href="#" className="underline font-bold ml-1">
+      <a href="/" className="underline font-bold ml-1">
         Shop now
       </a>
     </div>
