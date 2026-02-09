@@ -1,12 +1,12 @@
 import { useState } from 'react';
 import logoImage from '../assets/images/logo.jpg';
 import { FiSearch, FiUser, FiShoppingCart, FiHelpCircle, FiMenu } from 'react-icons/fi';
-import { Link } from 'react-router-dom';
+
 
 const Navbar = () => {
   const [activeCategory, setActiveCategory] = useState('Hot Deals');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [searchOpen, setSearchOpen] = useState(false);
+  
   
   const categories = [
     {name: 'Hot Deals', icon: '✨' },
@@ -66,10 +66,10 @@ const Navbar = () => {
 
               {/* Navigation Icons - right side */}
               <div className="flex items-center gap-3 md:gap-5">
-                <a href="#" className="hidden md:block border border-black text-black hover:bg-black hover:text-white px-3 md:px-4 py-1 md:py-2 rounded-full transition-colors text-sm md:text-base">
+                <a href="/" className="hidden md:block border border-black text-black hover:bg-black hover:text-white px-3 md:px-4 py-1 md:py-2 rounded-full transition-colors text-sm md:text-base">
                   Trade-in
                 </a>
-                <a href="#" className="hidden md:block text-black hover:text-primary transition-colors text-sm md:text-base">
+                <a href="/" className="hidden md:block text-black hover:text-primary transition-colors text-sm md:text-base">
                   <FiHelpCircle className="inline mr-1 text-black" />
                   Need help?
                 </a>
@@ -106,16 +106,16 @@ const Navbar = () => {
               {categories.map((category, index) => (
                 <a
                   key={index}
-                  href="#"
+                  href="/"
                   className="py-2 px-2 text-black border-b border-gray-100"
                 >
                   {typeof category === 'object' ? category.name : category}
                 </a>
               ))}
-              <a href="#" className="py-2 px-2 text-black border-b border-gray-100">
+              <a href="/" className="py-2 px-2 text-black border-b border-gray-100">
                 Trade-in
               </a>
-              <a href="#" className="py-2 px-2 text-black">
+              <a href="/" className="py-2 px-2 text-black">
                 <FiHelpCircle className="inline mr-2" />
                 Need help?
               </a>
@@ -132,7 +132,7 @@ const Navbar = () => {
                 return (
                   <a
                     key={index}
-                    href="#"
+                    href="/"
                     onClick={(e) => {
                       e.preventDefault();
                       setActiveCategory(typeof category === 'string' ? category : category.name);
