@@ -6,7 +6,7 @@ import iphone14Pro from '../assets/images/h2.jpg';
 import iphone13 from '../assets/images/h3.jpg';
 import iphoneSE from '../assets/images/iPhone 12 png.jpg';
 import iphone12 from '../assets/images/2025 Lineup.jpg';
-import { Link, useLocation } from "react-router-dom";
+
 
 const ProductCarousel = () => {
   const carouselRef = useRef(null);
