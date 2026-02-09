@@ -1,4 +1,5 @@
 import { useRef } from 'react';
+import { Link } from 'react-router-dom'; // ADD THIS IMPORT
 import { FiChevronLeft, FiChevronRight } from 'react-icons/fi';
 import iphone15Pro from '../assets/images/2025 Lineup.jpg';
 import iphone15 from '../assets/images/iphone 15.png';
@@ -6,7 +7,6 @@ import iphone14Pro from '../assets/images/h2.jpg';
 import iphone13 from '../assets/images/h3.jpg';
 import iphoneSE from '../assets/images/iPhone 12 png.jpg';
 import iphone12 from '../assets/images/2025 Lineup.jpg';
-
 
 const ProductCarousel = () => {
   const carouselRef = useRef(null);
@@ -29,7 +29,8 @@ const ProductCarousel = () => {
       desc: '128 GB • Black',
       rating: '★★★★☆ 4.7/5 (876)',
       price: '$699.00',
-      oldPrice: '$829.00'
+      oldPrice: '$829.00',
+      path: '/products/iphone15'
     },
     {
       badge: 'Bestseller',
@@ -38,7 +39,8 @@ const ProductCarousel = () => {
       desc: '256 GB • Space Black',
       rating: '★★★★★ 4.8/5 (2048)',
       price: '$749.00',
-      oldPrice: '$1,099.00'
+      oldPrice: '$1,099.00',
+      path: '/products/iphone14-pro'
     },
     {
       badge: 'Bestseller',
@@ -47,7 +49,8 @@ const ProductCarousel = () => {
       desc: '128 GB • Midnight',
       rating: '★★★★☆ 4.6/5 (3876)',
       price: '$499.00',
-      oldPrice: '$699.00'
+      oldPrice: '$699.00',
+      path: '/products/iphone13'
     },
     {
       badge: 'Bestseller',
@@ -56,7 +59,8 @@ const ProductCarousel = () => {
       desc: '64 GB • Midnight',
       rating: '★★★★☆ 4.4/5 (1532)',
       price: '$249.00',
-      oldPrice: '$429.00'
+      oldPrice: '$429.00',
+      path: '/products/iphone-se'
     },
     {
       badge: 'Bestseller',
@@ -65,7 +69,8 @@ const ProductCarousel = () => {
       desc: '64 GB • Blue',
       rating: '★★★★☆ 4.5/5 (2914)',
       price: '$349.00',
-      oldPrice: '$599.00'
+      oldPrice: '$599.00',
+      path: '/products/iphone12'
     }
   ];
 
@@ -101,16 +106,16 @@ const ProductCarousel = () => {
         </div>
         
         <div className="overflow-hidden">
-          <Link to="/Nextpage">
           <div
             ref={carouselRef}
             className="flex overflow-x-auto scroll-smooth gap-5 pb-5 -mx-4 px-4"
             style={{ scrollbarWidth: 'none', msOverflowStyle: 'none' }}
           >
             {products.map((product, index) => (
-              <div
-                key={index}
-                className="flex-shrink-0 w-72 bg-white rounded-xl p-5 shadow-sm border border-gray-100 hover:-translate-y-2 hover:shadow-md hover:border-primary transition-all"
+              <Link 
+                key={index} 
+                to={product.path || '#'} 
+                className="flex-shrink-0 w-72 bg-white rounded-xl p-5 shadow-sm border border-gray-100 hover:-translate-y-2 hover:shadow-md hover:border-primary transition-all block no-underline text-inherit"
               >
                 <span className="inline-block bg-red-50 text-primary text-xs font-semibold px-3 py-1 rounded mb-4 uppercase">
                   {product.badge}
@@ -128,10 +133,9 @@ const ProductCarousel = () => {
                 <p className="text-yellow-400 text-sm mb-3">{product.rating}</p>
                 <p className="font-bold text-primary text-lg">{product.price}</p>
                 <p className="text-gray-400 text-sm line-through">{product.oldPrice}</p>
-              </div>
+              </Link>
             ))}
           </div>
-          </Link>
         </div>
       </div>
     </section>
