@@ -30,7 +30,7 @@ const Footer = () => {
               <ul className="space-y-2">
                 {section.items.map((item, i) => (
                   <li key={i}>
-                    <a href="#" className="text-gray-400 hover:text-primary transition-colors">
+                    <a href="/" className="text-gray-400 hover:text-primary transition-colors">
                       {item}
                     </a>
                   </li>
@@ -47,16 +47,16 @@ const Footer = () => {
             </div>
             
             <div className="flex gap-6">
-              <a href="#" className="text-gray-400 hover:text-primary transition-colors">
+              <a href="https://www.facebook.com/" className="text-gray-400 hover:text-primary transition-colors">
                 <FaFacebook size={20} />
               </a>
-              <a href="#" className="text-gray-400 hover:text-primary transition-colors">
+              <a href="https://x.com/" className="text-gray-400 hover:text-primary transition-colors">
                 <FaTwitter size={20} />
               </a>
-              <a href="#" className="text-gray-400 hover:text-primary transition-colors">
+              <a href="https://www.instagram.com/" className="text-gray-400 hover:text-primary transition-colors">
                 <FaInstagram size={20} />
               </a>
-              <a href="#" className="text-gray-400 hover:text-primary transition-colors">
+              <a href="https://www.youtube.com/" className="text-gray-400 hover:text-primary transition-colors">
                 <FaYoutube size={20} />
               </a>
             </div>
